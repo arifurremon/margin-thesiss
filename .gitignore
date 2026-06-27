@@ -1,0 +1,7 @@
+# Ignore typical temporary files
+node_modules/
+.DS_Store
+npm-debug.log*
+.env
+.vscode/
+.idea/

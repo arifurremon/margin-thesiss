@@ -1,0 +1,9 @@
+/* assets/styles.css - simple placeholder styles */
+:root{--bg:#f7f7f9;--fg:#222;--accent:#0066cc}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:1.5rem}
+header{border-bottom:1px solid #e6e6e6;padding-bottom:0.75rem;margin-bottom:1rem}
+h1{margin:0;font-size:1.5rem}
+main{max-width:900px;margin:0 auto}
+a{color:var(--accent)}
+#content h2{margin-top:0}
